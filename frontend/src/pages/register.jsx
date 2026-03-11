@@ -27,9 +27,9 @@ function Register() {
     <div>
       <h2>Registro</h2>
       <form onSubmit={handleRegister}>
-        <input placeholder="Nombre" value={nombre} onChange={e => setNombre(e.target.value)} />
-        <input placeholder="Email" value={email} onChange={e => setEmail(e.target.value)} />
-        <input type="password" placeholder="Contraseña" value={password} onChange={e => setPassword(e.target.value)} />
+        <input placeholder="Nombre" value={nombre} onChange={e => setNombre(e.target.value)} required />
+        <input placeholder="Email" value={email} onChange={e => setEmail(e.target.value)} required />
+        <input type="password" placeholder="Contraseña" value={password} onChange={e => setPassword(e.target.value)} required />
         <select value={rol} onChange={e => setRol(e.target.value)}>
           <option value="usuario">Usuario</option>
           <option value="admin">Admin</option>
@@ -39,4 +39,5 @@ function Register() {
     </div>
   );
 }
+
 export default Register;

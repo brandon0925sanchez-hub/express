@@ -1,4 +1,4 @@
 function Usuario() {
-  return <h2>Panel Usuario</h2>;
+  return <h2>Paneles Usuario</h2>;
 }
 export default Usuario;
