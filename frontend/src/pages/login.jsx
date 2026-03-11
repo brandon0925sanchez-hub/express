@@ -33,11 +33,26 @@ function Login() {
     <div>
       <h2>Login</h2>
       <form onSubmit={handleLogin}>
-        <input type="email" placeholder="Correo" value={email} onChange={e => setEmail(e.target.value)} />
-        <input type="password" placeholder="Contraseña" value={password} onChange={e => setPassword(e.target.value)} />
+        <input 
+          type="email" 
+          placeholder="Correo" 
+          value={email} 
+          required   
+          onChange={e => setEmail(e.target.value)} 
+        />
+
+        <input 
+          type="password" 
+          placeholder="Contraseña" 
+          value={password} 
+          required   
+          onChange={e => setPassword(e.target.value)} 
+        />
+
         <button type="submit">Iniciar sesión</button>
       </form>
     </div>
   );
 }
+
 export default Login;
